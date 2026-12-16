@@ -1,0 +1,26 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.vite
+coverage
+
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+.claude/
+.vscode/
+.idea/
+*.qoder.site
+*.log
+Thumbs.db
+
+# Local release copies and private preparation records
+/发布准备/
